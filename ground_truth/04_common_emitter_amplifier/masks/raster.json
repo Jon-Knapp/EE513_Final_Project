@@ -1,0 +1,19 @@
+{
+ "ppm": 40.0,
+ "width_px": 5640,
+ "height_px": 4020,
+ "origin_mm": [
+  69.5,
+  44.5
+ ],
+ "px_to_mm": "x_mm = origin_x + (u + 0.5) / ppm ; y_mm = origin_y + (v + 0.5) / ppm",
+ "nets": {
+  "1": "+9V",
+  "2": "/BASE",
+  "3": "GND",
+  "4": "Net-(C2-+)",
+  "5": "Net-(C3-+)",
+  "6": "Net-(C3--)",
+  "7": "Net-(J2-Pin_1)"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "ppm": 40.0,
+ "width_px": 3600,
+ "height_px": 2840,
+ "origin_mm": [
+  74.5,
+  55.0
+ ],
+ "px_to_mm": "x_mm = origin_x + (u + 0.5) / ppm ; y_mm = origin_y + (v + 0.5) / ppm",
+ "nets": {
+  "1": "/VDIV",
+  "2": "/VIN",
+  "3": "/VOUT",
+  "4": "GND"
+ }
+}

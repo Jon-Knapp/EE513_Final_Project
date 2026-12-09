@@ -1,0 +1,491 @@
+{
+ "design": "01_led_resistor",
+ "source": {
+  "pcb": "kicad\\01_led_resistor\\01_led_resistor.kicad_pcb",
+  "sch": "kicad\\01_led_resistor\\01_led_resistor.kicad_sch",
+  "kicad_file_version": 20260206,
+  "generator_version": "10.0"
+ },
+ "units": "mm; KiCad frame, x right, y down. *_board fields are relative to the outline top-left corner.",
+ "outline": {
+  "rect_kicad": [
+   155.0,
+   80.0,
+   200.5,
+   141.0
+  ],
+  "width": 45.5,
+  "height": 61.0,
+  "corners_board": [
+   [
+    0,
+    0
+   ],
+   [
+    45.5,
+    0
+   ],
+   [
+    45.5,
+    61.0
+   ],
+   [
+    0,
+    61.0
+   ]
+  ],
+  "corner_order": "top-left, top-right, bottom-right, bottom-left (as seen from the top)",
+  "shapes": [
+   {
+    "type": "gr_rect",
+    "points": [
+     [
+      155.0,
+      80.0
+     ],
+     [
+      200.5,
+      80.0
+     ],
+     [
+      200.5,
+      141.0
+     ],
+     [
+      155.0,
+      141.0
+     ]
+    ]
+   }
+  ]
+ },
+ "footprints": [
+  {
+   "ref": "D1",
+   "value": "RED",
+   "footprint": "LED_THT:LED_D5.0mm",
+   "layer": "F.Cu",
+   "at_kicad": [
+    190.0,
+    122.0
+   ],
+   "at_board": [
+    35.0,
+    42.0
+   ],
+   "rotation": -90.0,
+   "courtyard_board": [
+    31.79,
+    40.06,
+    38.21,
+    46.49
+   ],
+   "pads": [
+    {
+     "pin": "1",
+     "net": "Net-(D1-K)",
+     "shape": "rect",
+     "type": "thru_hole",
+     "at_board": [
+      35.0,
+      42.0
+     ],
+     "rotation": 270.0,
+     "size": [
+      1.8,
+      1.8
+     ],
+     "drill": 0.9,
+     "function": "K_1"
+    },
+    {
+     "pin": "2",
+     "net": "GND",
+     "shape": "circle",
+     "type": "thru_hole",
+     "at_board": [
+      35.0,
+      44.54
+     ],
+     "rotation": 270.0,
+     "size": [
+      1.8,
+      1.8
+     ],
+     "drill": 0.9,
+     "function": "A_2"
+    }
+   ]
+  },
+  {
+   "ref": "J1",
+   "value": "~",
+   "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+   "layer": "F.Cu",
+   "at_kicad": [
+    165.0,
+    109.0
+   ],
+   "at_board": [
+    10.0,
+    29.0
+   ],
+   "rotation": 0.0,
+   "courtyard_board": [
+    8.23,
+    27.23,
+    11.77,
+    33.32
+   ],
+   "pads": [
+    {
+     "pin": "1",
+     "net": "+5V",
+     "shape": "rect",
+     "type": "thru_hole",
+     "at_board": [
+      10.0,
+      29.0
+     ],
+     "rotation": 0.0,
+     "size": [
+      1.7,
+      1.7
+     ],
+     "drill": 1.0,
+     "function": "Pin_1_1"
+    },
+    {
+     "pin": "2",
+     "net": "GND",
+     "shape": "circle",
+     "type": "thru_hole",
+     "at_board": [
+      10.0,
+      31.54
+     ],
+     "rotation": 0.0,
+     "size": [
+      1.7,
+      1.7
+     ],
+     "drill": 1.0,
+     "function": "Pin_2_2"
+    }
+   ]
+  },
+  {
+   "ref": "R1",
+   "value": "330",
+   "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+   "layer": "F.Cu",
+   "at_kicad": [
+    190.0,
+    97.92
+   ],
+   "at_board": [
+    35.0,
+    17.92
+   ],
+   "rotation": -90.0,
+   "courtyard_board": [
+    33.5,
+    16.87,
+    36.5,
+    29.13
+   ],
+   "pads": [
+    {
+     "pin": "1",
+     "net": "+5V",
+     "shape": "circle",
+     "type": "thru_hole",
+     "at_board": [
+      35.0,
+      17.92
+     ],
+     "rotation": 270.0,
+     "size": [
+      1.6,
+      1.6
+     ],
+     "drill": 0.8,
+     "function": ""
+    },
+    {
+     "pin": "2",
+     "net": "Net-(D1-K)",
+     "shape": "circle",
+     "type": "thru_hole",
+     "at_board": [
+      35.0,
+      28.08
+     ],
+     "rotation": 270.0,
+     "size": [
+      1.6,
+      1.6
+     ],
+     "drill": 0.8,
+     "function": ""
+    }
+   ]
+  }
+ ],
+ "nets": {
+  "+5V": [
+   "J1-1",
+   "R1-1"
+  ],
+  "GND": [
+   "D1-2",
+   "J1-2"
+  ],
+  "Net-(D1-K)": [
+   "D1-1",
+   "R1-2"
+  ]
+ },
+ "tracks_top": [
+  {
+   "net": "Net-(D1-K)",
+   "start_board": [
+    35.0,
+    28.08
+   ],
+   "end_board": [
+    35.0,
+    42.0
+   ],
+   "width": 0.2,
+   "mask_opening": 0.6,
+   "length": 13.92
+  },
+  {
+   "net": "GND",
+   "start_board": [
+    35.0,
+    44.54
+   ],
+   "end_board": [
+    35.0,
+    50.0
+   ],
+   "width": 0.2,
+   "mask_opening": 0.6,
+   "length": 5.46
+  },
+  {
+   "net": "GND",
+   "start_board": [
+    10.0,
+    50.0
+   ],
+   "end_board": [
+    10.0,
+    31.54
+   ],
+   "width": 0.2,
+   "mask_opening": 0.6,
+   "length": 18.46
+  },
+  {
+   "net": "GND",
+   "start_board": [
+    34.5,
+    50.5
+   ],
+   "end_board": [
+    10.5,
+    50.5
+   ],
+   "width": 0.2,
+   "mask_opening": 0.6,
+   "length": 24.0
+  },
+  {
+   "net": "GND",
+   "start_board": [
+    35.0,
+    50.0
+   ],
+   "end_board": [
+    34.5,
+    50.5
+   ],
+   "width": 0.2,
+   "mask_opening": 0.6,
+   "length": 0.7071
+  },
+  {
+   "net": "GND",
+   "start_board": [
+    10.5,
+    50.5
+   ],
+   "end_board": [
+    10.0,
+    50.0
+   ],
+   "width": 0.2,
+   "mask_opening": 0.6,
+   "length": 0.7071
+  },
+  {
+   "net": "+5V",
+   "start_board": [
+    34.5,
+    9.5
+   ],
+   "end_board": [
+    35.0,
+    10.0
+   ],
+   "width": 0.2,
+   "mask_opening": 0.6,
+   "length": 0.7071
+  },
+  {
+   "net": "+5V",
+   "start_board": [
+    10.0,
+    29.0
+   ],
+   "end_board": [
+    10.0,
+    10.0
+   ],
+   "width": 0.2,
+   "mask_opening": 0.6,
+   "length": 19.0
+  },
+  {
+   "net": "+5V",
+   "start_board": [
+    10.0,
+    10.0
+   ],
+   "end_board": [
+    10.5,
+    9.5
+   ],
+   "width": 0.2,
+   "mask_opening": 0.6,
+   "length": 0.7071
+  },
+  {
+   "net": "+5V",
+   "start_board": [
+    35.0,
+    10.0
+   ],
+   "end_board": [
+    35.0,
+    17.92
+   ],
+   "width": 0.2,
+   "mask_opening": 0.6,
+   "length": 7.92
+  },
+  {
+   "net": "+5V",
+   "start_board": [
+    10.5,
+    9.5
+   ],
+   "end_board": [
+    34.5,
+    9.5
+   ],
+   "width": 0.2,
+   "mask_opening": 0.6,
+   "length": 24.0
+  }
+ ],
+ "zones": [
+  {
+   "net": "GND",
+   "layers": [
+    "B.Cu"
+   ]
+  }
+ ],
+ "top_islands": [
+  {
+   "nets": [
+    "+5V"
+   ],
+   "pads": [
+    "J1-1",
+    "R1-1"
+   ],
+   "segments": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "nets": [
+    "GND"
+   ],
+   "pads": [
+    "D1-2",
+    "J1-2"
+   ],
+   "segments": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "nets": [
+    "Net-(D1-K)"
+   ],
+   "pads": [
+    "D1-1",
+    "R1-2"
+   ],
+   "segments": [
+    0
+   ]
+  }
+ ],
+ "checks": {
+  "top_shorts": [],
+  "nets_split_on_top": {},
+  "split_nets_joined_by_zone": {},
+  "unrouted_pins_on_top": [],
+  "schematic_vs_pcb": {
+   "match": true,
+   "only_in_first": [],
+   "only_in_second": [],
+   "net_names_differ": [],
+   "components_match": true
+  },
+  "arcs": 0,
+  "vias": 0
+ },
+ "stats": {
+  "footprints": 3,
+  "pads": 6,
+  "nets": 3,
+  "multi_pin_nets": 3,
+  "pin_pair_connections": 3,
+  "top_islands": 3,
+  "top_track_segments": 11,
+  "top_track_widths": [
+   0.2
+  ],
+  "top_track_mask_margins": [
+   0.2
+  ],
+  "top_track_length_total": 115.5884,
+  "top_track_length_median": 7.92
+ }
+}

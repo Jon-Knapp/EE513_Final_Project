@@ -1,0 +1,1560 @@
+{
+ "design": "05_astable_multivibrator",
+ "source": {
+  "pcb": "kicad\\05_astable_multivibrator\\05_astable_multivibrator.kicad_pcb",
+  "sch": "kicad\\05_astable_multivibrator\\05_astable_multivibrator.kicad_sch",
+  "kicad_file_version": 20260206,
+  "generator_version": "10.0"
+ },
+ "units": "mm; KiCad frame, x right, y down. *_board fields are relative to the outline top-left corner.",
+ "outline": {
+  "rect_kicad": [
+   72.5,
+   54.0,
+   220.5,
+   150.0
+  ],
+  "width": 148.0,
+  "height": 96.0,
+  "corners_board": [
+   [
+    0,
+    0
+   ],
+   [
+    148.0,
+    0
+   ],
+   [
+    148.0,
+    96.0
+   ],
+   [
+    0,
+    96.0
+   ]
+  ],
+  "corner_order": "top-left, top-right, bottom-right, bottom-left (as seen from the top)",
+  "shapes": [
+   {
+    "type": "gr_rect",
+    "points": [
+     [
+      72.5,
+      54.0
+     ],
+     [
+      220.5,
+      54.0
+     ],
+     [
+      220.5,
+      150.0
+     ],
+     [
+      72.5,
+      150.0
+     ]
+    ]
+   }
+  ]
+ },
+ "footprints": [
+  {
+   "ref": "C1",
+   "value": "10u",
+   "footprint": "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm",
+   "layer": "F.Cu",
+   "at_kicad": [
+    144.0,
+    104.5
+   ],
+   "at_board": [
+    71.5,
+    50.5
+   ],
+   "rotation": 0.0,
+   "courtyard_board": [
+    69.75,
+    47.75,
+    75.25,
+    53.25
+   ],
+   "pads": [
+    {
+     "pin": "1",
+     "net": "Net-(C1-+)",
+     "shape": "roundrect",
+     "type": "thru_hole",
+     "at_board": [
+      71.5,
+      50.5
+     ],
+     "rotation": 0.0,
+     "size": [
+      1.6,
+      1.6
+     ],
+     "drill": 0.8,
+     "function": "+_1"
+    },
+    {
+     "pin": "2",
+     "net": "/B2",
+     "shape": "circle",
+     "type": "thru_hole",
+     "at_board": [
+      73.5,
+      50.5
+     ],
+     "rotation": 0.0,
+     "size": [
+      1.6,
+      1.6
+     ],
+     "drill": 0.8,
+     "function": "-_2"
+    }
+   ]
+  },
+  {
+   "ref": "Q1",
+   "value": "2N3904",
+   "footprint": "Package_TO_SOT_THT:TO-92_Inline",
+   "layer": "F.Cu",
+   "at_kicad": [
+    132.5,
+    114.0
+   ],
+   "at_board": [
+    60.0,
+    60.0
+   ],
+   "rotation": 90.0,
+   "courtyard_board": [
+    57.27,
+    56.0,
+    62.01,
+    61.46
+   ],
+   "pads": [
+    {
+     "pin": "1",
+     "net": "GND",
+     "shape": "rect",
+     "type": "thru_hole",
+     "at_board": [
+      60.0,
+      60.0
+     ],
+     "rotation": 90.0,
+     "size": [
+      1.05,
+      1.5
+     ],
+     "drill": 0.75,
+     "function": "E_1"
+    },
+    {
+     "pin": "2",
+     "net": "/B1",
+     "shape": "oval",
+     "type": "thru_hole",
+     "at_board": [
+      60.0,
+      58.73
+     ],
+     "rotation": 90.0,
+     "size": [
+      1.05,
+      1.5
+     ],
+     "drill": 0.75,
+     "function": "B_2"
+    },
+    {
+     "pin": "3",
+     "net": "Net-(C1-+)",
+     "shape": "oval",
+     "type": "thru_hole",
+     "at_board": [
+      60.0,
+      57.46
+     ],
+     "rotation": 90.0,
+     "size": [
+      1.05,
+      1.5
+     ],
+     "drill": 0.75,
+     "function": "C_3"
+    }
+   ]
+  },
+  {
+   "ref": "R3",
+   "value": "47k",
+   "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+   "layer": "F.Cu",
+   "at_kicad": [
+    115.0,
+    86.42
+   ],
+   "at_board": [
+    42.5,
+    32.42
+   ],
+   "rotation": -90.0,
+   "courtyard_board": [
+    41.0,
+    31.37,
+    44.0,
+    43.63
+   ],
+   "pads": [
+    {
+     "pin": "1",
+     "net": "+5V",
+     "shape": "circle",
+     "type": "thru_hole",
+     "at_board": [
+      42.5,
+      32.42
+     ],
+     "rotation": 270.0,
+     "size": [
+      1.6,
+      1.6
+     ],
+     "drill": 0.8,
+     "function": ""
+    },
+    {
+     "pin": "2",
+     "net": "/B1",
+     "shape": "circle",
+     "type": "thru_hole",
+     "at_board": [
+      42.5,
+      42.58
+     ],
+     "rotation": 270.0,
+     "size": [
+      1.6,
+      1.6
+     ],
+     "drill": 0.8,
+     "function": ""
+    }
+   ]
+  },
+  {
+   "ref": "J1",
+   "value": "BAT+",
+   "footprint": "Connector_Wire:SolderWire-0.5sqmm_1x01_D0.9mm_OD2.1mm",
+   "layer": "F.Cu",
+   "at_kicad": [
+    92.0,
+    76.5
+   ],
+   "at_board": [
+    19.5,
+    22.5
+   ],
+   "rotation": 0.0,
+   "courtyard_board": [
+    17.7,
+    20.92,
+    21.3,
+    24.08
+   ],
+   "pads": [
+    {
+     "pin": "1",
+     "net": "+5V",
+     "shape": "roundrect",
+     "type": "thru_hole",
+     "at_board": [
+      19.5,
+      22.5
+     ],
+     "rotation": 0.0,
+     "size": [
+      2.15,
+      2.15
+     ],
+     "drill": 1.15,
+     "function": "Pin_1_1"
+    }
+   ]
+  },
+  {
+   "ref": "R1",
+   "value": "330",
+   "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+   "layer": "F.Cu",
+   "at_kicad": [
+    132.5,
+    74.42
+   ],
+   "at_board": [
+    60.0,
+    20.42
+   ],
+   "rotation": -90.0,
+   "courtyard_board": [
+    58.5,
+    19.37,
+    61.5,
+    31.63
+   ],
+   "pads": [
+    {
+     "pin": "1",
+     "net": "+5V",
+     "shape": "circle",
+     "type": "thru_hole",
+     "at_board": [
+      60.0,
+      20.42
+     ],
+     "rotation": 270.0,
+     "size": [
+      1.6,
+      1.6
+     ],
+     "drill": 0.8,
+     "function": ""
+    },
+    {
+     "pin": "2",
+     "net": "Net-(D1-K)",
+     "shape": "circle",
+     "type": "thru_hole",
+     "at_board": [
+      60.0,
+      30.58
+     ],
+     "rotation": 270.0,
+     "size": [
+      1.6,
+      1.6
+     ],
+     "drill": 0.8,
+     "function": ""
+    }
+   ]
+  },
+  {
+   "ref": "D2",
+   "value": "GREEN",
+   "footprint": "LED_THT:LED_D5.0mm",
+   "layer": "F.Cu",
+   "at_kicad": [
+    189.0,
+    95.46
+   ],
+   "at_board": [
+    116.5,
+    41.46
+   ],
+   "rotation": -90.0,
+   "courtyard_board": [
+    113.29,
+    39.52,
+    119.71,
+    45.95
+   ],
+   "pads": [
+    {
+     "pin": "1",
+     "net": "Net-(D2-K)",
+     "shape": "rect",
+     "type": "thru_hole",
+     "at_board": [
+      116.5,
+      41.46
+     ],
+     "rotation": 270.0,
+     "size": [
+      1.8,
+      1.8
+     ],
+     "drill": 0.9,
+     "function": "K_1"
+    },
+    {
+     "pin": "2",
+     "net": "Net-(C2-+)",
+     "shape": "circle",
+     "type": "thru_hole",
+     "at_board": [
+      116.5,
+      44.0
+     ],
+     "rotation": 270.0,
+     "size": [
+      1.8,
+      1.8
+     ],
+     "drill": 0.9,
+     "function": "A_2"
+    }
+   ]
+  },
+  {
+   "ref": "Q2",
+   "value": "2N3904",
+   "footprint": "Package_TO_SOT_THT:TO-92_Inline",
+   "layer": "F.Cu",
+   "at_kicad": [
+    189.0,
+    114.0
+   ],
+   "at_board": [
+    116.5,
+    60.0
+   ],
+   "rotation": 90.0,
+   "courtyard_board": [
+    113.77,
+    56.0,
+    118.51,
+    61.46
+   ],
+   "pads": [
+    {
+     "pin": "1",
+     "net": "GND",
+     "shape": "rect",
+     "type": "thru_hole",
+     "at_board": [
+      116.5,
+      60.0
+     ],
+     "rotation": 90.0,
+     "size": [
+      1.05,
+      1.5
+     ],
+     "drill": 0.75,
+     "function": "E_1"
+    },
+    {
+     "pin": "2",
+     "net": "/B2",
+     "shape": "oval",
+     "type": "thru_hole",
+     "at_board": [
+      116.5,
+      58.73
+     ],
+     "rotation": 90.0,
+     "size": [
+      1.05,
+      1.5
+     ],
+     "drill": 0.75,
+     "function": "B_2"
+    },
+    {
+     "pin": "3",
+     "net": "Net-(C2-+)",
+     "shape": "oval",
+     "type": "thru_hole",
+     "at_board": [
+      116.5,
+      57.46
+     ],
+     "rotation": 90.0,
+     "size": [
+      1.05,
+      1.5
+     ],
+     "drill": 0.75,
+     "function": "C_3"
+    }
+   ]
+  },
+  {
+   "ref": "J2",
+   "value": "BAT-",
+   "footprint": "Connector_Wire:SolderWire-0.5sqmm_1x01_D0.9mm_OD2.1mm",
+   "layer": "F.Cu",
+   "at_kicad": [
+    91.5,
+    128.5
+   ],
+   "at_board": [
+    19.0,
+    74.5
+   ],
+   "rotation": 0.0,
+   "courtyard_board": [
+    17.2,
+    72.92,
+    20.8,
+    76.08
+   ],
+   "pads": [
+    {
+     "pin": "1",
+     "net": "GND",
+     "shape": "roundrect",
+     "type": "thru_hole",
+     "at_board": [
+      19.0,
+      74.5
+     ],
+     "rotation": 0.0,
+     "size": [
+      2.15,
+      2.15
+     ],
+     "drill": 1.15,
+     "function": "Pin_1_1"
+    }
+   ]
+  },
+  {
+   "ref": "D1",
+   "value": "RED",
+   "footprint": "LED_THT:LED_D5.0mm",
+   "layer": "F.Cu",
+   "at_kicad": [
+    132.5,
+    95.225
+   ],
+   "at_board": [
+    60.0,
+    41.225
+   ],
+   "rotation": -90.0,
+   "courtyard_board": [
+    56.79,
+    39.285,
+    63.21,
+    45.715
+   ],
+   "pads": [
+    {
+     "pin": "1",
+     "net": "Net-(D1-K)",
+     "shape": "rect",
+     "type": "thru_hole",
+     "at_board": [
+      60.0,
+      41.225
+     ],
+     "rotation": 270.0,
+     "size": [
+      1.8,
+      1.8
+     ],
+     "drill": 0.9,
+     "function": "K_1"
+    },
+    {
+     "pin": "2",
+     "net": "Net-(C1-+)",
+     "shape": "circle",
+     "type": "thru_hole",
+     "at_board": [
+      60.0,
+      43.765
+     ],
+     "rotation": 270.0,
+     "size": [
+      1.8,
+      1.8
+     ],
+     "drill": 0.9,
+     "function": "A_2"
+    }
+   ]
+  },
+  {
+   "ref": "R2",
+   "value": "330",
+   "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+   "layer": "F.Cu",
+   "at_kicad": [
+    189.0,
+    74.84
+   ],
+   "at_board": [
+    116.5,
+    20.84
+   ],
+   "rotation": -90.0,
+   "courtyard_board": [
+    115.0,
+    19.79,
+    118.0,
+    32.05
+   ],
+   "pads": [
+    {
+     "pin": "1",
+     "net": "+5V",
+     "shape": "circle",
+     "type": "thru_hole",
+     "at_board": [
+      116.5,
+      20.84
+     ],
+     "rotation": 270.0,
+     "size": [
+      1.6,
+      1.6
+     ],
+     "drill": 0.8,
+     "function": ""
+    },
+    {
+     "pin": "2",
+     "net": "Net-(D2-K)",
+     "shape": "circle",
+     "type": "thru_hole",
+     "at_board": [
+      116.5,
+      31.0
+     ],
+     "rotation": 270.0,
+     "size": [
+      1.6,
+      1.6
+     ],
+     "drill": 0.8,
+     "function": ""
+    }
+   ]
+  },
+  {
+   "ref": "C2",
+   "value": "10u",
+   "footprint": "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm",
+   "layer": "F.Cu",
+   "at_kicad": [
+    200.5,
+    105.0
+   ],
+   "at_board": [
+    128.0,
+    51.0
+   ],
+   "rotation": 0.0,
+   "courtyard_board": [
+    126.25,
+    48.25,
+    131.75,
+    53.75
+   ],
+   "pads": [
+    {
+     "pin": "1",
+     "net": "Net-(C2-+)",
+     "shape": "roundrect",
+     "type": "thru_hole",
+     "at_board": [
+      128.0,
+      51.0
+     ],
+     "rotation": 0.0,
+     "size": [
+      1.6,
+      1.6
+     ],
+     "drill": 0.8,
+     "function": "+_1"
+    },
+    {
+     "pin": "2",
+     "net": "/B1",
+     "shape": "circle",
+     "type": "thru_hole",
+     "at_board": [
+      130.0,
+      51.0
+     ],
+     "rotation": 0.0,
+     "size": [
+      1.6,
+      1.6
+     ],
+     "drill": 0.8,
+     "function": "-_2"
+    }
+   ]
+  },
+  {
+   "ref": "R4",
+   "value": "47k",
+   "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+   "layer": "F.Cu",
+   "at_kicad": [
+    176.5,
+    74.42
+   ],
+   "at_board": [
+    104.0,
+    20.42
+   ],
+   "rotation": -90.0,
+   "courtyard_board": [
+    102.5,
+    19.37,
+    105.5,
+    31.63
+   ],
+   "pads": [
+    {
+     "pin": "1",
+     "net": "+5V",
+     "shape": "circle",
+     "type": "thru_hole",
+     "at_board": [
+      104.0,
+      20.42
+     ],
+     "rotation": 270.0,
+     "size": [
+      1.6,
+      1.6
+     ],
+     "drill": 0.8,
+     "function": ""
+    },
+    {
+     "pin": "2",
+     "net": "/B2",
+     "shape": "circle",
+     "type": "thru_hole",
+     "at_board": [
+      104.0,
+      30.58
+     ],
+     "rotation": 270.0,
+     "size": [
+      1.6,
+      1.6
+     ],
+     "drill": 0.8,
+     "function": ""
+    }
+   ]
+  }
+ ],
+ "nets": {
+  "+5V": [
+   "J1-1",
+   "R1-1",
+   "R2-1",
+   "R3-1",
+   "R4-1"
+  ],
+  "/B1": [
+   "C2-2",
+   "Q1-2",
+   "R3-2"
+  ],
+  "/B2": [
+   "C1-2",
+   "Q2-2",
+   "R4-2"
+  ],
+  "GND": [
+   "J2-1",
+   "Q1-1",
+   "Q2-1"
+  ],
+  "Net-(C1-+)": [
+   "C1-1",
+   "D1-2",
+   "Q1-3"
+  ],
+  "Net-(C2-+)": [
+   "C2-1",
+   "D2-2",
+   "Q2-3"
+  ],
+  "Net-(D1-K)": [
+   "D1-1",
+   "R1-2"
+  ],
+  "Net-(D2-K)": [
+   "D2-1",
+   "R2-2"
+  ]
+ },
+ "tracks_top": [
+  {
+   "net": "Net-(C1-+)",
+   "start_board": [
+    71.5,
+    50.5
+   ],
+   "end_board": [
+    60.0,
+    50.5
+   ],
+   "width": 0.2,
+   "mask_opening": 0.6,
+   "length": 11.5
+  },
+  {
+   "net": "Net-(C1-+)",
+   "start_board": [
+    60.0,
+    50.5
+   ],
+   "end_board": [
+    60.0,
+    44.0
+   ],
+   "width": 0.2,
+   "mask_opening": 0.6,
+   "length": 6.5
+  },
+  {
+   "net": "Net-(C1-+)",
+   "start_board": [
+    60.0,
+    57.46
+   ],
+   "end_board": [
+    60.0,
+    50.5
+   ],
+   "width": 0.2,
+   "mask_opening": 0.6,
+   "length": 6.96
+  },
+  {
+   "net": "/B2",
+   "start_board": [
+    104.0,
+    50.5
+   ],
+   "end_board": [
+    104.0,
+    58.0
+   ],
+   "width": 0.2,
+   "mask_opening": 0.6,
+   "length": 7.5
+  },
+  {
+   "net": "/B2",
+   "start_board": [
+    104.73,
+    58.73
+   ],
+   "end_board": [
+    116.5,
+    58.73
+   ],
+   "width": 0.2,
+   "mask_opening": 0.6,
+   "length": 11.77
+  },
+  {
+   "net": "/B2",
+   "start_board": [
+    104.0,
+    58.0
+   ],
+   "end_board": [
+    104.73,
+    58.73
+   ],
+   "width": 0.2,
+   "mask_opening": 0.6,
+   "length": 1.0324
+  },
+  {
+   "net": "/B2",
+   "start_board": [
+    73.5,
+    50.5
+   ],
+   "end_board": [
+    104.0,
+    50.5
+   ],
+   "width": 0.2,
+   "mask_opening": 0.6,
+   "length": 30.5
+  },
+  {
+   "net": "/B2",
+   "start_board": [
+    104.0,
+    30.58
+   ],
+   "end_board": [
+    104.0,
+    50.5
+   ],
+   "width": 0.2,
+   "mask_opening": 0.6,
+   "length": 19.92
+  },
+  {
+   "net": "GND",
+   "start_board": [
+    60.0,
+    74.5
+   ],
+   "end_board": [
+    116.0,
+    74.5
+   ],
+   "width": 0.2,
+   "mask_opening": 0.6,
+   "length": 56.0
+  },
+  {
+   "net": "GND",
+   "start_board": [
+    60.0,
+    60.0
+   ],
+   "end_board": [
+    60.0,
+    74.5
+   ],
+   "width": 0.2,
+   "mask_opening": 0.6,
+   "length": 14.5
+  },
+  {
+   "net": "GND",
+   "start_board": [
+    19.0,
+    74.5
+   ],
+   "end_board": [
+    60.0,
+    74.5
+   ],
+   "width": 0.2,
+   "mask_opening": 0.6,
+   "length": 41.0
+  },
+  {
+   "net": "GND",
+   "start_board": [
+    116.5,
+    74.0
+   ],
+   "end_board": [
+    116.5,
+    60.0
+   ],
+   "width": 0.2,
+   "mask_opening": 0.6,
+   "length": 14.0
+  },
+  {
+   "net": "GND",
+   "start_board": [
+    116.0,
+    74.5
+   ],
+   "end_board": [
+    116.5,
+    74.0
+   ],
+   "width": 0.2,
+   "mask_opening": 0.6,
+   "length": 0.7071
+  },
+  {
+   "net": "/B1",
+   "start_board": [
+    130.0,
+    51.0
+   ],
+   "end_board": [
+    137.0,
+    51.0
+   ],
+   "width": 0.2,
+   "mask_opening": 0.6,
+   "length": 7.0
+  },
+  {
+   "net": "/B1",
+   "start_board": [
+    42.73,
+    58.73
+   ],
+   "end_board": [
+    42.5,
+    58.5
+   ],
+   "width": 0.2,
+   "mask_opening": 0.6,
+   "length": 0.3253
+  },
+  {
+   "net": "/B1",
+   "start_board": [
+    134.0,
+    80.5
+   ],
+   "end_board": [
+    12.5,
+    80.5
+   ],
+   "width": 0.2,
+   "mask_opening": 0.6,
+   "length": 121.5
+  },
+  {
+   "net": "/B1",
+   "start_board": [
+    12.5,
+    80.5
+   ],
+   "end_board": [
+    11.5,
+    79.5
+   ],
+   "width": 0.2,
+   "mask_opening": 0.6,
+   "length": 1.4142
+  },
+  {
+   "net": "/B1",
+   "start_board": [
+    11.5,
+    79.5
+   ],
+   "end_board": [
+    11.5,
+    56.0
+   ],
+   "width": 0.2,
+   "mask_opening": 0.6,
+   "length": 23.5
+  },
+  {
+   "net": "/B1",
+   "start_board": [
+    60.0,
+    58.73
+   ],
+   "end_board": [
+    42.73,
+    58.73
+   ],
+   "width": 0.2,
+   "mask_opening": 0.6,
+   "length": 17.27
+  },
+  {
+   "net": "/B1",
+   "start_board": [
+    42.5,
+    55.5
+   ],
+   "end_board": [
+    42.5,
+    42.58
+   ],
+   "width": 0.2,
+   "mask_opening": 0.6,
+   "length": 12.92
+  },
+  {
+   "net": "/B1",
+   "start_board": [
+    11.5,
+    56.0
+   ],
+   "end_board": [
+    12.0,
+    55.5
+   ],
+   "width": 0.2,
+   "mask_opening": 0.6,
+   "length": 0.7071
+  },
+  {
+   "net": "/B1",
+   "start_board": [
+    42.5,
+    58.5
+   ],
+   "end_board": [
+    42.5,
+    55.5
+   ],
+   "width": 0.2,
+   "mask_opening": 0.6,
+   "length": 3.0
+  },
+  {
+   "net": "/B1",
+   "start_board": [
+    137.5,
+    77.0
+   ],
+   "end_board": [
+    134.0,
+    80.5
+   ],
+   "width": 0.2,
+   "mask_opening": 0.6,
+   "length": 4.9497
+  },
+  {
+   "net": "/B1",
+   "start_board": [
+    137.5,
+    51.5
+   ],
+   "end_board": [
+    137.5,
+    77.0
+   ],
+   "width": 0.2,
+   "mask_opening": 0.6,
+   "length": 25.5
+  },
+  {
+   "net": "/B1",
+   "start_board": [
+    137.0,
+    51.0
+   ],
+   "end_board": [
+    137.5,
+    51.5
+   ],
+   "width": 0.2,
+   "mask_opening": 0.6,
+   "length": 0.7071
+  },
+  {
+   "net": "/B1",
+   "start_board": [
+    12.0,
+    55.5
+   ],
+   "end_board": [
+    42.5,
+    55.5
+   ],
+   "width": 0.2,
+   "mask_opening": 0.6,
+   "length": 30.5
+  },
+  {
+   "net": "+5V",
+   "start_board": [
+    116.0,
+    16.0
+   ],
+   "end_board": [
+    116.5,
+    16.5
+   ],
+   "width": 0.2,
+   "mask_opening": 0.6,
+   "length": 0.7071
+  },
+  {
+   "net": "+5V",
+   "start_board": [
+    42.5,
+    32.42
+   ],
+   "end_board": [
+    42.5,
+    16.0
+   ],
+   "width": 0.2,
+   "mask_opening": 0.6,
+   "length": 16.42
+  },
+  {
+   "net": "+5V",
+   "start_board": [
+    116.5,
+    16.5
+   ],
+   "end_board": [
+    116.5,
+    20.84
+   ],
+   "width": 0.2,
+   "mask_opening": 0.6,
+   "length": 4.34
+  },
+  {
+   "net": "+5V",
+   "start_board": [
+    104.0,
+    16.0
+   ],
+   "end_board": [
+    116.0,
+    16.0
+   ],
+   "width": 0.2,
+   "mask_opening": 0.6,
+   "length": 12.0
+  },
+  {
+   "net": "+5V",
+   "start_board": [
+    20.0,
+    16.0
+   ],
+   "end_board": [
+    42.5,
+    16.0
+   ],
+   "width": 0.2,
+   "mask_opening": 0.6,
+   "length": 22.5
+  },
+  {
+   "net": "+5V",
+   "start_board": [
+    60.0,
+    20.42
+   ],
+   "end_board": [
+    60.0,
+    16.0
+   ],
+   "width": 0.2,
+   "mask_opening": 0.6,
+   "length": 4.42
+  },
+  {
+   "net": "+5V",
+   "start_board": [
+    42.5,
+    16.0
+   ],
+   "end_board": [
+    60.0,
+    16.0
+   ],
+   "width": 0.2,
+   "mask_opening": 0.6,
+   "length": 17.5
+  },
+  {
+   "net": "+5V",
+   "start_board": [
+    19.5,
+    16.5
+   ],
+   "end_board": [
+    20.0,
+    16.0
+   ],
+   "width": 0.2,
+   "mask_opening": 0.6,
+   "length": 0.7071
+  },
+  {
+   "net": "+5V",
+   "start_board": [
+    19.5,
+    22.5
+   ],
+   "end_board": [
+    19.5,
+    16.5
+   ],
+   "width": 0.2,
+   "mask_opening": 0.6,
+   "length": 6.0
+  },
+  {
+   "net": "+5V",
+   "start_board": [
+    104.0,
+    20.42
+   ],
+   "end_board": [
+    104.0,
+    16.0
+   ],
+   "width": 0.2,
+   "mask_opening": 0.6,
+   "length": 4.42
+  },
+  {
+   "net": "+5V",
+   "start_board": [
+    60.0,
+    16.0
+   ],
+   "end_board": [
+    104.0,
+    16.0
+   ],
+   "width": 0.2,
+   "mask_opening": 0.6,
+   "length": 44.0
+  },
+  {
+   "net": "Net-(D1-K)",
+   "start_board": [
+    60.0,
+    30.58
+   ],
+   "end_board": [
+    60.0,
+    41.46
+   ],
+   "width": 0.2,
+   "mask_opening": 0.6,
+   "length": 10.88
+  },
+  {
+   "net": "Net-(D2-K)",
+   "start_board": [
+    116.5,
+    31.0
+   ],
+   "end_board": [
+    116.5,
+    41.46
+   ],
+   "width": 0.2,
+   "mask_opening": 0.6,
+   "length": 10.46
+  },
+  {
+   "net": "Net-(C2-+)",
+   "start_board": [
+    128.0,
+    51.0
+   ],
+   "end_board": [
+    116.5,
+    51.0
+   ],
+   "width": 0.2,
+   "mask_opening": 0.6,
+   "length": 11.5
+  },
+  {
+   "net": "Net-(C2-+)",
+   "start_board": [
+    116.5,
+    51.0
+   ],
+   "end_board": [
+    116.5,
+    57.46
+   ],
+   "width": 0.2,
+   "mask_opening": 0.6,
+   "length": 6.46
+  },
+  {
+   "net": "Net-(C2-+)",
+   "start_board": [
+    116.5,
+    44.0
+   ],
+   "end_board": [
+    116.5,
+    51.0
+   ],
+   "width": 0.2,
+   "mask_opening": 0.6,
+   "length": 7.0
+  }
+ ],
+ "zones": [
+  {
+   "net": "GND",
+   "layers": [
+    "B.Cu"
+   ]
+  }
+ ],
+ "top_islands": [
+  {
+   "nets": [
+    "+5V"
+   ],
+   "pads": [
+    "J1-1",
+    "R1-1",
+    "R2-1",
+    "R3-1",
+    "R4-1"
+   ],
+   "segments": [
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36
+   ]
+  },
+  {
+   "nets": [
+    "/B1"
+   ],
+   "pads": [
+    "C2-2",
+    "Q1-2",
+    "R3-2"
+   ],
+   "segments": [
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25
+   ]
+  },
+  {
+   "nets": [
+    "/B2"
+   ],
+   "pads": [
+    "C1-2",
+    "Q2-2",
+    "R4-2"
+   ],
+   "segments": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "nets": [
+    "GND"
+   ],
+   "pads": [
+    "J2-1",
+    "Q1-1",
+    "Q2-1"
+   ],
+   "segments": [
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "nets": [
+    "Net-(C1-+)"
+   ],
+   "pads": [
+    "C1-1",
+    "D1-2",
+    "Q1-3"
+   ],
+   "segments": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "nets": [
+    "Net-(C2-+)"
+   ],
+   "pads": [
+    "C2-1",
+    "D2-2",
+    "Q2-3"
+   ],
+   "segments": [
+    39,
+    40,
+    41
+   ]
+  },
+  {
+   "nets": [
+    "Net-(D1-K)"
+   ],
+   "pads": [
+    "D1-1",
+    "R1-2"
+   ],
+   "segments": [
+    37
+   ]
+  },
+  {
+   "nets": [
+    "Net-(D2-K)"
+   ],
+   "pads": [
+    "D2-1",
+    "R2-2"
+   ],
+   "segments": [
+    38
+   ]
+  }
+ ],
+ "checks": {
+  "top_shorts": [],
+  "nets_split_on_top": {},
+  "split_nets_joined_by_zone": {},
+  "unrouted_pins_on_top": [],
+  "schematic_vs_pcb": {
+   "match": true,
+   "only_in_first": [],
+   "only_in_second": [],
+   "net_names_differ": [],
+   "components_match": true
+  },
+  "arcs": 0,
+  "vias": 0
+ },
+ "stats": {
+  "footprints": 12,
+  "pads": 24,
+  "nets": 8,
+  "multi_pin_nets": 8,
+  "pin_pair_connections": 27,
+  "top_islands": 8,
+  "top_track_segments": 42,
+  "top_track_widths": [
+   0.2
+  ],
+  "top_track_mask_margins": [
+   0.2
+  ],
+  "top_track_length_total": 650.4971,
+  "top_track_length_median": 10.67
+ }
+}

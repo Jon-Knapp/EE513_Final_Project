@@ -1,0 +1,122 @@
+[
+ {
+  "design": "01_led_resistor",
+  "outline_mm": [
+   45.5,
+   61.0
+  ],
+  "parts": 3,
+  "pads": 6,
+  "nets": 3,
+  "multi_pin_nets": 3,
+  "connections": 3,
+  "top_islands": 3,
+  "track_widths_mm": [
+   0.2
+  ],
+  "track_mask_opening_mm": [
+   0.6
+  ],
+  "schematic_matches_pcb": true,
+  "top_shorts": 0,
+  "nets_split_on_top": [],
+  "split_nets_joined_by_back_zone": [],
+  "unrouted_pins_on_top": []
+ },
+ {
+  "design": "02_divider_rc_filter",
+  "outline_mm": [
+   90.0,
+   71.0
+  ],
+  "parts": 6,
+  "pads": 12,
+  "nets": 4,
+  "multi_pin_nets": 4,
+  "connections": 13,
+  "top_islands": 4,
+  "track_widths_mm": [
+   0.2
+  ],
+  "track_mask_opening_mm": [
+   0.6
+  ],
+  "schematic_matches_pcb": true,
+  "top_shorts": 0,
+  "nets_split_on_top": [],
+  "split_nets_joined_by_back_zone": [],
+  "unrouted_pins_on_top": []
+ },
+ {
+  "design": "03_transistor_switch",
+  "outline_mm": [
+   65.5,
+   75.5
+  ],
+  "parts": 7,
+  "pads": 17,
+  "nets": 6,
+  "multi_pin_nets": 6,
+  "connections": 14,
+  "top_islands": 6,
+  "track_widths_mm": [
+   0.2
+  ],
+  "track_mask_opening_mm": [
+   0.6
+  ],
+  "schematic_matches_pcb": true,
+  "top_shorts": 0,
+  "nets_split_on_top": [],
+  "split_nets_joined_by_back_zone": [],
+  "unrouted_pins_on_top": []
+ },
+ {
+  "design": "04_common_emitter_amplifier",
+  "outline_mm": [
+   141.0,
+   100.5
+  ],
+  "parts": 12,
+  "pads": 25,
+  "nets": 7,
+  "multi_pin_nets": 7,
+  "connections": 41,
+  "top_islands": 7,
+  "track_widths_mm": [
+   0.2
+  ],
+  "track_mask_opening_mm": [
+   0.6
+  ],
+  "schematic_matches_pcb": true,
+  "top_shorts": 0,
+  "nets_split_on_top": [],
+  "split_nets_joined_by_back_zone": [],
+  "unrouted_pins_on_top": []
+ },
+ {
+  "design": "05_astable_multivibrator",
+  "outline_mm": [
+   148.0,
+   96.0
+  ],
+  "parts": 12,
+  "pads": 24,
+  "nets": 8,
+  "multi_pin_nets": 8,
+  "connections": 27,
+  "top_islands": 8,
+  "track_widths_mm": [
+   0.2
+  ],
+  "track_mask_opening_mm": [
+   0.6
+  ],
+  "schematic_matches_pcb": true,
+  "top_shorts": 0,
+  "nets_split_on_top": [],
+  "split_nets_joined_by_back_zone": [],
+  "unrouted_pins_on_top": []
+ }
+]
