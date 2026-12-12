@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# EE 513 Project 3 data: too large to commit (the README describes the capture procedure).
+# One sample photo is committed in baseline/tests/data for the tests.
+photos/
+eval_quick/
+eval_out/defects/
+eval_out/overlays/

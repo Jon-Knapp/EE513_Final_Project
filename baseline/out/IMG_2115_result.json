@@ -1,0 +1,132 @@
+{
+ "board": "03_transistor_switch.kicad_pcb",
+ "ppm": 20.0,
+ "verdict": "PASS",
+ "netlist_ok": true,
+ "pixel_ok": true,
+ "anomaly_score_mm2": 0.0,
+ "min_defect_mm2": 0.25,
+ "opens": [],
+ "shorts": [],
+ "missing_pads": [],
+ "pixel_defects": {
+  "extra": [],
+  "missing": []
+ },
+ "extracted_netlist": [
+  [
+   "D1.1",
+   "R3.2"
+  ],
+  [
+   "D1.2",
+   "Q1.3"
+  ],
+  [
+   "J1.1",
+   "R3.1",
+   "SW1.1",
+   "SW1.1"
+  ],
+  [
+   "J1.2",
+   "Q1.1",
+   "R2.2"
+  ],
+  [
+   "Q1.2",
+   "R1.2",
+   "R2.1"
+  ],
+  [
+   "R1.1",
+   "SW1.2",
+   "SW1.2"
+  ]
+ ],
+ "reference_netlist": [
+  [
+   "D1.1",
+   "R3.2"
+  ],
+  [
+   "D1.2",
+   "Q1.3"
+  ],
+  [
+   "J1.1",
+   "R3.1",
+   "SW1.1",
+   "SW1.1"
+  ],
+  [
+   "J1.2",
+   "Q1.1",
+   "R2.2"
+  ],
+  [
+   "Q1.2",
+   "R1.2",
+   "R2.1"
+  ],
+  [
+   "R1.1",
+   "SW1.2",
+   "SW1.2"
+  ]
+ ],
+ "pad_coverage": {
+  "D1.1": 0.989,
+  "D1.2": 0.948,
+  "SW1.1": 0.998,
+  "SW1.2": 1.0,
+  "J1.1": 0.97,
+  "J1.2": 0.997,
+  "R1.1": 1.0,
+  "R1.2": 0.957,
+  "Q1.1": 0.965,
+  "Q1.2": 0.951,
+  "Q1.3": 0.981,
+  "R2.1": 0.967,
+  "R2.2": 0.997,
+  "R3.1": 1.0,
+  "R3.2": 0.997
+ },
+ "narrow_gaps_not_inspected": 2,
+ "silk_shift_mm": [
+  0.05,
+  0.05
+ ],
+ "copper_threshold_b_L": [
+  -10.0,
+  56.3
+ ],
+ "seconds_analyze": 0.106,
+ "registration": {
+  "orientation_deg": 0,
+  "orientation_score": 0.4088880121707916,
+  "ecc_refined": true,
+  "ecc_cc": 0.9243975365251864,
+  "corners_px": [
+   [
+    626.25,
+    1248.199951171875
+   ],
+   [
+    1262.739990234375,
+    1243.77001953125
+   ],
+   [
+    1277.8299560546875,
+    1958.280029296875
+   ],
+   [
+    644.9000244140625,
+    1968.9300537109375
+   ]
+  ]
+ },
+ "seconds": 0.438,
+ "photo": "..\\photos\\03_transistor_switch\\3a\\IMG_2115.JPG",
+ "kicad_nets_split_on_top_copper": {}
+}

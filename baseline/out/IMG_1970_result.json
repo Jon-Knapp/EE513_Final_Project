@@ -1,0 +1,89 @@
+{
+ "board": "01_led_resistor.kicad_pcb",
+ "ppm": 20.0,
+ "verdict": "PASS",
+ "netlist_ok": true,
+ "pixel_ok": true,
+ "anomaly_score_mm2": 0.0,
+ "min_defect_mm2": 0.25,
+ "opens": [],
+ "shorts": [],
+ "missing_pads": [],
+ "pixel_defects": {
+  "extra": [],
+  "missing": []
+ },
+ "extracted_netlist": [
+  [
+   "D1.1",
+   "R1.2"
+  ],
+  [
+   "D1.2",
+   "J1.2"
+  ],
+  [
+   "J1.1",
+   "R1.1"
+  ]
+ ],
+ "reference_netlist": [
+  [
+   "D1.1",
+   "R1.2"
+  ],
+  [
+   "D1.2",
+   "J1.2"
+  ],
+  [
+   "J1.1",
+   "R1.1"
+  ]
+ ],
+ "pad_coverage": {
+  "D1.1": 0.995,
+  "D1.2": 0.995,
+  "J1.1": 0.957,
+  "J1.2": 0.926,
+  "R1.1": 0.958,
+  "R1.2": 0.948
+ },
+ "narrow_gaps_not_inspected": 0,
+ "silk_shift_mm": [
+  0.05,
+  0.1
+ ],
+ "copper_threshold_b_L": [
+  -10.0,
+  52.65
+ ],
+ "seconds_analyze": 0.063,
+ "registration": {
+  "orientation_deg": 0,
+  "orientation_score": 0.34450042247772217,
+  "ecc_refined": true,
+  "ecc_cc": 0.8950295080866819,
+  "corners_px": [
+   [
+    627.3499755859375,
+    1260.5
+   ],
+   [
+    1070.8199462890625,
+    1248.5699462890625
+   ],
+   [
+    1093.199951171875,
+    1830.510009765625
+   ],
+   [
+    644.8400268554688,
+    1841.3199462890625
+   ]
+  ]
+ },
+ "seconds": 0.327,
+ "photo": "..\\photos\\01_led_resistor\\1a\\IMG_1970.JPG",
+ "kicad_nets_split_on_top_copper": {}
+}

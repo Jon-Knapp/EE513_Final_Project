@@ -1,0 +1,111 @@
+{
+ "board": "02_divider_rc_filter.kicad_pcb",
+ "ppm": 20.0,
+ "verdict": "PASS",
+ "netlist_ok": true,
+ "pixel_ok": true,
+ "anomaly_score_mm2": 0.0,
+ "min_defect_mm2": 0.25,
+ "opens": [],
+ "shorts": [],
+ "missing_pads": [],
+ "pixel_defects": {
+  "extra": [],
+  "missing": []
+ },
+ "extracted_netlist": [
+  [
+   "C1.1",
+   "J2.1",
+   "R3.2"
+  ],
+  [
+   "C1.2",
+   "J1.2",
+   "J2.2",
+   "R2.2"
+  ],
+  [
+   "J1.1",
+   "R1.1"
+  ],
+  [
+   "R1.2",
+   "R2.1",
+   "R3.1"
+  ]
+ ],
+ "reference_netlist": [
+  [
+   "C1.1",
+   "J2.1",
+   "R3.2"
+  ],
+  [
+   "C1.2",
+   "J1.2",
+   "J2.2",
+   "R2.2"
+  ],
+  [
+   "J1.1",
+   "R1.1"
+  ],
+  [
+   "R1.2",
+   "R2.1",
+   "R3.1"
+  ]
+ ],
+ "pad_coverage": {
+  "R2.1": 0.99,
+  "R2.2": 0.98,
+  "J2.1": 0.938,
+  "J2.2": 0.976,
+  "C1.1": 0.992,
+  "C1.2": 1.0,
+  "R3.1": 0.985,
+  "R3.2": 0.99,
+  "J1.1": 0.944,
+  "J1.2": 0.993,
+  "R1.1": 0.993,
+  "R1.2": 1.0
+ },
+ "narrow_gaps_not_inspected": 0,
+ "silk_shift_mm": [
+  0.05,
+  0.05
+ ],
+ "copper_threshold_b_L": [
+  -14.0,
+  55.4
+ ],
+ "seconds_analyze": 0.117,
+ "registration": {
+  "orientation_deg": 0,
+  "orientation_score": 0.27889516949653625,
+  "ecc_refined": true,
+  "ecc_cc": 0.8951242962113608,
+  "corners_px": [
+   [
+    627.530029296875,
+    1262.510009765625
+   ],
+   [
+    1492.0799560546875,
+    1241.0400390625
+   ],
+   [
+    1512.8800048828125,
+    1912.260009765625
+   ],
+   [
+    648.5700073242188,
+    1938.8299560546875
+   ]
+  ]
+ },
+ "seconds": 0.531,
+ "photo": "..\\photos\\02_divider_rc_filter\\2a\\IMG_2067.JPG",
+ "kicad_nets_split_on_top_copper": {}
+}

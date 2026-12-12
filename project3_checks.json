@@ -1,0 +1,332 @@
+{
+ "threshold_score": 0.184,
+ "designs": [
+  {
+   "design": "1",
+   "name": "01_led_resistor",
+   "size_mm": [
+    45.5,
+    61.0
+   ],
+   "footprints": 3,
+   "pads": 6,
+   "segments": 11,
+   "kicad_nets": 3,
+   "top_side_nets": 3,
+   "nets_joined_off_top": 0,
+   "narrow_gaps": 0,
+   "boards": [
+    "1a",
+    "1b",
+    "1c",
+    "1d",
+    "1e",
+    "1f"
+   ],
+   "photo_px_per_mm": [
+    9.7,
+    9.7
+   ]
+  },
+  {
+   "design": "2",
+   "name": "02_divider_rc_filter",
+   "size_mm": [
+    90.0,
+    71.0
+   ],
+   "footprints": 6,
+   "pads": 12,
+   "segments": 20,
+   "kicad_nets": 4,
+   "top_side_nets": 4,
+   "nets_joined_off_top": 0,
+   "narrow_gaps": 0,
+   "boards": [
+    "2a",
+    "2b",
+    "2c"
+   ],
+   "photo_px_per_mm": [
+    9.6,
+    9.6
+   ]
+  },
+  {
+   "design": "3",
+   "name": "03_transistor_switch",
+   "size_mm": [
+    65.5,
+    75.5
+   ],
+   "footprints": 7,
+   "pads": 17,
+   "segments": 23,
+   "kicad_nets": 6,
+   "top_side_nets": 6,
+   "nets_joined_off_top": 0,
+   "narrow_gaps": 2,
+   "boards": [
+    "3a",
+    "3b",
+    "3c"
+   ],
+   "photo_px_per_mm": [
+    9.6,
+    9.6
+   ]
+  },
+  {
+   "design": "4",
+   "name": "04_common_emitter_amplifier",
+   "size_mm": [
+    141.0,
+    100.5
+   ],
+   "footprints": 12,
+   "pads": 25,
+   "segments": 41,
+   "kicad_nets": 7,
+   "top_side_nets": 7,
+   "nets_joined_off_top": 0,
+   "narrow_gaps": 5,
+   "boards": [
+    "4a",
+    "4b",
+    "4c"
+   ],
+   "photo_px_per_mm": [
+    9.5,
+    9.5
+   ]
+  },
+  {
+   "design": "5",
+   "name": "05_astable_multivibrator",
+   "size_mm": [
+    148.0,
+    96.0
+   ],
+   "footprints": 12,
+   "pads": 24,
+   "segments": 42,
+   "kicad_nets": 8,
+   "top_side_nets": 8,
+   "nets_joined_off_top": 0,
+   "narrow_gaps": 6,
+   "boards": [
+    "5a",
+    "5b",
+    "5c"
+   ],
+   "photo_px_per_mm": [
+    9.5,
+    9.5
+   ]
+  }
+ ],
+ "breakdown": {
+  "val": {
+   "open": {
+    "n": 120,
+    "netlist": 120,
+    "pixel": 0,
+    "combined": 120,
+    "combined_wilson95": [
+     1.0,
+     0.9689797289440706,
+     1.0
+    ]
+   },
+   "short": {
+    "n": 120,
+    "netlist": 120,
+    "pixel": 64,
+    "combined": 120,
+    "combined_wilson95": [
+     1.0,
+     0.9689797289440706,
+     1.0
+    ]
+   },
+   "spur": {
+    "n": 120,
+    "netlist": 0,
+    "pixel": 120,
+    "combined": 120,
+    "combined_wilson95": [
+     1.0,
+     0.9689797289440706,
+     1.0
+    ]
+   },
+   "good": {
+    "n": 120,
+    "max_pixel_score_mm2": 0.115,
+    "netlist_fail": 0
+   }
+  },
+  "test": {
+   "open": {
+    "n": 60,
+    "netlist": 60,
+    "pixel": 0,
+    "combined": 60,
+    "combined_wilson95": [
+     1.0,
+     0.9398260695220669,
+     0.9999999999999999
+    ]
+   },
+   "short": {
+    "n": 60,
+    "netlist": 60,
+    "pixel": 33,
+    "combined": 60,
+    "combined_wilson95": [
+     1.0,
+     0.9398260695220669,
+     0.9999999999999999
+    ]
+   },
+   "spur": {
+    "n": 60,
+    "netlist": 0,
+    "pixel": 60,
+    "combined": 60,
+    "combined_wilson95": [
+     1.0,
+     0.9398260695220669,
+     0.9999999999999999
+    ]
+   },
+   "good": {
+    "n": 60,
+    "max_pixel_score_mm2": 0.055,
+    "netlist_fail": 0
+   }
+  }
+ },
+ "pipeline_example": {
+  "photo": "photos/03_transistor_switch/3c/IMG_2150.JPG",
+  "verdict": "PASS",
+  "orientation_deg": 0,
+  "ecc_cc": 0.8787800754895444,
+  "silk_shift_mm": [
+   0.0,
+   0.05
+  ]
+ },
+ "defect_examples": [
+  {
+   "image": "1f_IMG_2051_open.jpg",
+   "board": "1f",
+   "kind": "open",
+   "size": "0.415",
+   "size_unit": "mm",
+   "netlist_ok": "False",
+   "opens": "1",
+   "shorts": "0",
+   "pixel_score_mm2": "0.0",
+   "x_mm": "35.0",
+   "y_mm": "13.21",
+   "crop_mm": 10.0
+  },
+  {
+   "image": "4c_IMG_2200_short.jpg",
+   "board": "4c",
+   "kind": "short",
+   "size": "5.356",
+   "size_unit": "mm",
+   "netlist_ok": "False",
+   "opens": "0",
+   "shorts": "1",
+   "pixel_score_mm2": "1.19",
+   "x_mm": "63.02",
+   "y_mm": "42.62",
+   "crop_mm": 10.0
+  },
+  {
+   "image": "2c_IMG_2099_spur.jpg",
+   "board": "2c",
+   "kind": "spur",
+   "size": "0.463",
+   "size_unit": "mm2",
+   "netlist_ok": "True",
+   "opens": "0",
+   "shorts": "0",
+   "pixel_score_mm2": "0.443",
+   "x_mm": "60.35",
+   "y_mm": "20.6",
+   "crop_mm": 10.0
+  }
+ ],
+ "defect_grid": [
+  {
+   "image": "1f_IMG_2051_open.jpg",
+   "board": "1f",
+   "split": "test",
+   "kind": "open",
+   "size": "0.415",
+   "size_unit": "mm",
+   "netlist_ok": "False",
+   "opens": "1",
+   "shorts": "0",
+   "pixel_score_mm2": "0.0",
+   "caught": "True",
+   "crop_mm": 7.0
+  },
+  {
+   "image": "4c_IMG_2200_short.jpg",
+   "board": "4c",
+   "split": "test",
+   "kind": "short",
+   "size": "5.356",
+   "size_unit": "mm",
+   "netlist_ok": "False",
+   "opens": "0",
+   "shorts": "1",
+   "pixel_score_mm2": "1.19",
+   "caught": "True",
+   "crop_mm": 8.8
+  },
+  {
+   "image": "2c_IMG_2099_spur.jpg",
+   "board": "2c",
+   "split": "test",
+   "kind": "spur",
+   "size": "0.463",
+   "size_unit": "mm2",
+   "netlist_ok": "True",
+   "opens": "0",
+   "shorts": "0",
+   "pixel_score_mm2": "0.443",
+   "caught": "True",
+   "crop_mm": 7.0
+  },
+  {
+   "image": "3a_IMG_2115_open.jpg",
+   "board": "3a",
+   "split": "val",
+   "kind": "open",
+   "size": "0.412",
+   "size_unit": "mm",
+   "netlist_ok": "False",
+   "opens": "1",
+   "shorts": "0",
+   "pixel_score_mm2": "0.0",
+   "caught": "True",
+   "crop_mm": 7.0
+  }
+ ],
+ "defect_full_example": {
+  "image": "5c_IMG_2252_short.jpg",
+  "board": "5c",
+  "kind": "short",
+  "size": "5.9",
+  "opens": "0",
+  "shorts": "1",
+  "pixel_score_mm2": "2.5"
+ },
+ "missed_defects": []
+}
