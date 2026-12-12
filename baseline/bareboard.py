@@ -1,6 +1,11 @@
 """bareboard: classical bare-board inspection from one top-view photo.
 
     python bareboard.py photo.jpg board.kicad_pcb [--out DIR] [--ppm 20]
+    python bareboard.py FOLDER --kicad-root ../kicad [--out DIR]
+
+A folder is processed photo by photo. Each photo's design comes from the board
+label in its file or folder name (3c_IMG_2150.JPG is design 3, layout
+<kicad-root>/03_*/*.kicad_pcb), unless one layout is given for all of them.
 
 Steps
   1. Find the dark solder-mask board against the light background, fit its
@@ -591,24 +596,19 @@ def kicad_netlist_diff(board, ref_assign):
     return {net: len(labs) for net, labs in by_net.items() if len(labs) > 1}
 
 
-def main(argv=None):
-    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument('photo')
-    ap.add_argument('kicad_pcb')
-    ap.add_argument('--out', default='bareboard_out')
-    ap.add_argument('--ppm', type=float, default=PPM)
-    ap.add_argument('--min-defect', type=float, default=MIN_DEFECT_MM2,
-                    help='extra/missing copper blob area (mm^2) that fails a board; set it from evaluate.py')
-    a = ap.parse_args(argv)
-    img = cv2.imread(a.photo, cv2.IMREAD_COLOR)
+OPERATING_POINT_MM2 = 0.184   # blob threshold that evaluate.py picked on the 12 validation boards
+
+
+def _inspect_one(photo, board, a):
+    img = cv2.imread(photo, cv2.IMREAD_COLOR)
     if img is None:
-        sys.exit(f'cannot read {a.photo}')
-    board = Board(a.kicad_pcb)
+        print(f'{photo}: cannot read')
+        return None
     res, aux = check(img, board, a.ppm, min_defect_mm2=a.min_defect)
-    res['photo'] = a.photo
+    res['photo'] = photo
     res['kicad_nets_split_on_top_copper'] = kicad_netlist_diff(board, reference(board, a.ppm)[1])
     os.makedirs(a.out, exist_ok=True)
-    stem = os.path.splitext(os.path.basename(a.photo))[0]
+    stem = os.path.splitext(os.path.basename(photo))[0]
     cv2.imwrite(os.path.join(a.out, stem + '_registered.png'), aux['warped'])
     cv2.imwrite(os.path.join(a.out, stem + '_copper.png'), aux['copper'])
     cv2.imwrite(os.path.join(a.out, stem + '_overlay.png'),
@@ -617,10 +617,58 @@ def main(argv=None):
                                          for k, v in res['pixel_defects'].items()}))
     with open(os.path.join(a.out, stem + '_result.json'), 'w') as f:
         json.dump(res, f, indent=1)
-    print(f"{res['verdict']}  opens={len(res['opens'])} shorts={len(res['shorts'])} "
+    print(f"{os.path.basename(photo)}: {res['verdict']}  opens={len(res['opens'])} shorts={len(res['shorts'])} "
           f"missing_pads={len(res['missing_pads'])} largest_copper_blob={res['anomaly_score_mm2']:.2f} mm2 "
           f"({res['seconds']} s)")
-    return 0 if res['verdict'] == 'PASS' else 1
+    return res
+
+
+def main(argv=None):
+    import glob
+    import re
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument('photo', help='a photo, or a folder of photos')
+    ap.add_argument('kicad_pcb', nargs='?', help='layout for every photo (else found from --kicad-root)')
+    ap.add_argument('--kicad-root', default=os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'kicad'),
+                    help='folder holding 01_*/ ... 05_*/ with the .kicad_pcb files')
+    ap.add_argument('--out', default='bareboard_out')
+    ap.add_argument('--ppm', type=float, default=PPM)
+    ap.add_argument('--min-defect', type=float, default=OPERATING_POINT_MM2,
+                    help='extra/missing copper blob area (mm^2) that fails a board (default: the evaluated operating point)')
+    a = ap.parse_args(argv)
+    if os.path.isdir(a.photo):
+        photos = sorted(p for p in glob.glob(os.path.join(a.photo, '**', '*'), recursive=True)
+                        if p.lower().endswith(('.jpg', '.jpeg', '.png')) and 'title' not in os.path.basename(p).lower())
+    else:
+        photos = [a.photo]
+    if not photos:
+        sys.exit(f'no photos in {a.photo}')
+    layouts = {}
+    for p in sorted(glob.glob(os.path.join(a.kicad_root, '0[0-9]_*', '*.kicad_pcb'))):
+        layouts[str(int(os.path.basename(os.path.dirname(p))[:2]))] = p
+    boards, results, t0 = {}, [], time.perf_counter()
+    for photo in photos:
+        pcb = a.kicad_pcb
+        if pcb is None:
+            hits = re.findall(r'(?<![0-9a-zA-Z])([1-9])([a-fA-F])(?![0-9a-zA-Z])', os.path.relpath(photo, a.photo)
+                              if os.path.isdir(a.photo) else os.path.basename(photo))
+            pcb = layouts.get(hits[-1][0]) if hits else None
+            if pcb is None:
+                print(f'{photo}: no board label in the name and no layout given; skipped')
+                continue
+        if pcb not in boards:
+            boards[pcb] = Board(pcb)
+        r = _inspect_one(photo, boards[pcb], a)
+        if r is not None:
+            results.append(r)
+    if not results:
+        return 2
+    n_fail = sum(r['verdict'] != 'PASS' for r in results)
+    dt = time.perf_counter() - t0
+    if len(results) > 1:
+        print(f'{len(results)} photos: {len(results) - n_fail} PASS, {n_fail} FAIL; '
+              f'{dt / len(results):.2f} s per photo, outputs in {a.out}')
+    return 0 if n_fail == 0 else 1
 
 
 if __name__ == '__main__':
