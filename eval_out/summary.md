@@ -19,5 +19,5 @@ Netlist connections on good photos: precision 1.0000, recall 1.0000.
 
 Trace width: median 0.472 mm measured vs 0.2 mm design copper (0.6 mm mask opening); repeatability SD 0.0038 mm within a board, 0.0242 mm between boards.
 
-Time per photo: 0.83 s +/- 0.50 s (n=179, 4 parallel jobs).
+Time per photo: 0.87 s +/- 0.54 s (n=179, 4 parallel jobs).
 

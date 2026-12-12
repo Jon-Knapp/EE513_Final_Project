@@ -149,18 +149,28 @@ and 6 held-out boards (1e, 1f, 2c, 3c, 4c, 5c) were never used for tuning. Inter
 
 ## Reproduce the full evaluation
 
-The full photo set (180 JPG + 180 DNG) is several gigabytes, so it is **not committed**. With the photos in
-`photos/<design>/<board>/IMG_####.JPG`:
+The photos are too large to commit, so they are published as **GitHub releases** instead:
+
+| Release | Assets | Use |
+|---|---|---|
+| [`data-v1`](https://github.com/Jon-Knapp/EE513_Final_Project/releases/tag/data-v1) | `photos_<design>.zip` (all 180 analysed JPEGs, byte-identical), `photos_manifest.csv` (SHA-256 of every photo), board label shots | Input to the evaluation |
+| [`synthetic-v1`](https://github.com/Jon-Knapp/EE513_Final_Project/releases/tag/synthetic-v1) | `synthetic_defects_design<N>.zip` (every painted defect as the checker received it), `defects_index.csv`, `evaluation_results.zip` | Check the findings without rerunning, or compare after a rerun |
+| [`v1.0`](https://github.com/Jon-Knapp/EE513_Final_Project/releases/tag/v1.0) | README figures and the report PDF | Documentation |
+
+Download the five `photos_*.zip` files from `data-v1` into the repository root and unzip them there.
+This recreates `photos/<design>/<board>/IMG_####.JPG`. Then run:
 
 ```bash
 cd baseline
-python evaluate.py --photos ../photos --kicad-root ../kicad --out ../eval_out --jobs 4 --save-defects
+python evaluate.py --photos ../photos --kicad-root ../kicad --out ../eval_out --jobs 4 --save-defects all
 python make_report_figures.py --photos ../photos --kicad-root ../kicad --eval ../eval_out --figures ../figures --checks ../project3_checks.json
 ```
 
+The defects are seeded from each file name, so this run regenerates the same 540 defects as `synthetic-v1`.
 `eval_out/summary.md` and `summary.json` hold every number above. `eval_out/defects/` holds each simulated
 defect as the checker received it, with `index.csv`. The report notebook,
 `Project 3 Report IEEE.ipynb`, reads these files. `baseline/README.md` documents every option.
+`baseline/package_release.py` rebuilds the release assets, and `release_notes/` holds the release descriptions.
 
 ## Tests
 

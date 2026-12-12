@@ -128,8 +128,8 @@
   "recall": 1.0
  },
  "timing_seconds_per_photo": {
-  "mean": 0.8260279329608939,
-  "sd": 0.50433131276532,
+  "mean": 0.8680234636871511,
+  "sd": 0.5355911113409986,
   "n": 179,
   "jobs": 4,
   "note": "full pipeline per photo on one CPU core (parallel runs share the CPU)"
@@ -212,7 +212,7 @@
    "4c": {
     "n_photos": 10,
     "mean_mm": 0.4602918833494186,
-    "sd_mm": 0.0013646004887224836
+    "sd_mm": 0.0013646004887224834
    },
    "5a": {
     "n_photos": 10,
